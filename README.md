@@ -1,93 +1,37 @@
 <div align="center">
 
-# Hi, I'm Abdul Basith 👋
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/header-v1.svg"/><img src="assets/header-v1.svg" alt="Sharann Manojkumar"/></picture>
 
-### Undergraduate · BICT (Hons) @ SEUSL · AI & ML Builder
-
-*I build AI agents, full-stack web products, and the guardrails that keep them safe.*
-
-<img src="assets/coding-24h.svg" alt="Animated: back view of a developer coding with coffee while the sun and moon cross the window over 24 hours" width="800" />
+<a href="https://sharann.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/PORTFOLIO-0d1117?style=flat-square&logoColor=ffffff"/><img src="https://img.shields.io/badge/PORTFOLIO-ffffff?style=flat-square&logoColor=000000" alt="Portfolio"/></picture></a>
+<a href="https://sharann.dev/Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/RESUME-0d1117?style=flat-square&logo=adobeacrobatreader&logoColor=ffffff"/><img src="https://img.shields.io/badge/RESUME-ffffff?style=flat-square&logo=adobeacrobatreader&logoColor=000000" alt="Resume"/></picture></a>
+<a href="https://linkedin.com/in/sharannm"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LINKEDIN-0d1117?style=flat-square&logo=linkedin&logoColor=ffffff"/><img src="https://img.shields.io/badge/LINKEDIN-ffffff?style=flat-square&logo=linkedin&logoColor=000000" alt="LinkedIn"/></picture></a>
+<a href="https://x.com/m_sharann"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/X-0d1117?style=flat-square"/><img src="https://img.shields.io/badge/X-ffffff?style=flat-square" alt="X"/></picture></a>
+<a href="mailto:sharannmanojkumar@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/EMAIL-0d1117?style=flat-square"/><img src="https://img.shields.io/badge/EMAIL-ffffff?style=flat-square" alt="Email"/></picture></a>
 
 </div>
 
----
-
-## 🧭 What I'm about
-
-- **Agents with boundaries.** I like building AI systems where the model proposes and deterministic code decides. Tool access, spending limits, and approvals belong in the gateway, not the prompt.
-- **Products, not just demos.** Auth, admin panels, RAG chat, payments flows, deployment on Render and Vercel.
-- **Learning in public.** Quantum computing with Qiskit, RAG pipelines, MCP servers, and the occasional reverse-engineering rabbit hole.
-
-## 🛠️ Toolkit
-
-<p>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=ibm&logoColor=white" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
-
-**AI & agents:** Claude Code · MCP servers · RAG pipelines · WhatsApp AI bots · LLM tool use
-**Web & infra:** Vercel · Render · Docker · REST APIs · Tailwind CSS
-**Blockchain (testnet):** Cardano · Midnight · smart-contract prototyping
-
-## 🔭 Featured work
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[Softora](https://github.com/abdullllbasith/softora)** | IT solutions website with an admin panel and RAG-powered chat | TypeScript · React · Express · MongoDB |
-| **[Universal AI Knowledge Hub](https://github.com/abdullllbasith/universal-ai-knowledge-hub)** | Reusable knowledge sources, retrieval, grounded answers, and a chat engine | TypeScript |
-| **[Universal AI Knowledge Hub SaaS](https://github.com/abdullllbasith/universal-ai-knowledge-hub-saas)** | Multi-tenant SaaS built on the knowledge hub | TypeScript |
-| **[WhatsApp AI Kit](https://github.com/abdullllbasith/whatsapp-ai-kit)** | Reusable WhatsApp Web AI engine with admin registration and QR pairing | TypeScript |
-| **[Kavi AI Agent](https://github.com/abdullllbasith/Kavi-Ai-Agent)** | Conversational AI agent project | TypeScript |
-| **SEYVIXA TrustOS** | Team project (UniHack 2026): a trust layer for AI agents in procurement, using Cardano and Midnight test networks | TypeScript · Cardano · Midnight |
-
-<details>
-<summary><b>More projects</b></summary>
-
-- **Ikram Villa** and **Aaliyah Villa**: luxury booking websites (React)
-- **Expense Tracker**: personal finance app (HTML/JS)
-- **SoftCV**: live resume builder
-- **Team Track**: employee management system (C)
-- **AI Design Critic**: Java
-- **SEUSL AI Assistant**: Python
-
-</details>
-
-## 📊 GitHub at a glance
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s01.svg"/><img src="assets/s01.svg" alt="01 — whoami"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/whoami.svg"/><img src="assets/whoami.svg" alt="About Sharann"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s02.svg"/><img src="assets/s02.svg" alt="02 — system map"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/ecosystem.svg"/><img src="assets/ecosystem.svg" alt="Project ecosystem"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s03.svg"/><img src="assets/s03.svg" alt="03 — projects"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/projects.svg"/><img src="assets/projects.svg" alt="15 projects"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s04.svg"/><img src="assets/s04.svg" alt="04 — telemetry"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/telemetry.svg"/><img src="assets/telemetry.svg" alt="Animated development telemetry"/></picture>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=abdullllbasith&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullllbasith&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/github-stats.svg"/><img src="assets/github-stats.svg" width="97%" alt="GitHub statistics and repository languages"/></picture>
 
-<br />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=abdullllbasith&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Sharann-del&bg_color=00000000&color=ffffff&line=ffffff&point=ffffff&area_color=ffffff&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY"/><img src="https://github-readme-activity-graph.vercel.app/graph?username=Sharann-del&bg_color=00000000&color=000000&line=000000&point=000000&area_color=000000&area=true&hide_border=true&radius=0&custom_title=CONTRIBUTION%20TELEMETRY" width="97%" alt="GitHub contribution activity"/></picture>
 
 </div>
 
-## 📫 Let's connect
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s05.svg"/><img src="assets/s05.svg" alt="05 — the route"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/timeline.svg"/><img src="assets/timeline.svg" alt="Development timeline"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/experience.svg"/><img src="assets/experience.svg" alt="Professional experience"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/s06.svg"/><img src="assets/s06.svg" alt="06 — stack"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stack.svg"/><img src="assets/stack.svg" alt="Technical stack"/></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/footer.svg"/><img src="assets/footer.svg" alt="Current status"/></picture>
 
-I'm open to internships, collaborations, and conversations about AI agents, trustworthy automation, and full-stack products.
-
-<p>
-  <a href="https://github.com/abdullllbasith"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- Add your LinkedIn / portfolio / email here -->
-  <a href="https://github.com/abdullllbasith/abdul-basith-portfolio"><img src="https://img.shields.io/badge/Portfolio-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</p>
-
-<div align="center">
-
-<sub>*"Agents propose. Deterministic code decides."*</sub>
-
-</div>
+<!-- one responsive picture per visual; no duplicate light/dark rendering -->
