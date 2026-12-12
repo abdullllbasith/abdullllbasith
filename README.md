@@ -10,8 +10,6 @@
 
 </div>
 
-</div>
-
 ---
 
 ## 🧭 What I'm about
