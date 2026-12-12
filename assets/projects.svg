@@ -1,4 +1,4 @@
-<svg viewBox="0 0 1000 1690" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fifteen projects by Sharann Manojkumar">
+<svg viewBox="0 0 1000 1690" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fifteen projects by Abdul Basith">
   <style>
     :root { --ink:#000000; --paper:#FFFFFF; }
     @media (prefers-color-scheme:dark) { :root { --ink:#FFFFFF; --paper:#000000; } }
@@ -18,108 +18,108 @@
 
   <g class="mono">
     <g class="row r1" transform="translate(0 20)">
-      <text class="title" x="48" y="24">01 / API KEYCHAIN</text>
-      <text class="copy" x="48" y="49">Unified LLM gateway across eight inference networks, with encrypted credential storage and one consistent provider interface.</text>
-      <text class="copy" x="48" y="68">Tracks requests and usage analytics while protecting API keys with AES-256-GCM encryption.</text>
-      <text class="meta" x="48" y="87">NEXT.JS · TYPESCRIPT · FASTAPI · PYTHON · SUPABASE · SECURITY</text>
+      <text class="title" x="48" y="24">01 / SEYVIXA TRUSTOS</text>
+      <text class="copy" x="48" y="49">Trust layer for AI agents in SME procurement: the gateway enforces, the owner approves by wallet signature.</text>
+      <text class="copy" x="48" y="68">Midnight proves supplier eligibility privately; Cardano testnet holds a prototype escrow. Test networks only.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT · CARDANO · MIDNIGHT · AIKEN · UNIHACK 2026</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r2" transform="translate(0 130)">
-      <text class="title" x="48" y="24">02 / PROPOSALOS</text>
-      <text class="copy" x="48" y="49">AI-assisted RFP discovery and response platform built at Ambian Strategy from the initial architecture onward.</text>
-      <text class="copy" x="48" y="68">Collects opportunities from 11+ procurement portals, scores business fit, and reduces response work from days to hours.</text>
-      <text class="meta" x="48" y="87">NEXT.JS · FASTAPI · PYTHON · SUPABASE · SCRAPING · AI FIT-SCORING</text>
+      <text class="title" x="48" y="24">02 / CORTEX</text>
+      <text class="copy" x="48" y="49">AI-powered enterprise business operating system: inventory, CRM, sales, finance, HR and analytics in one workspace.</text>
+      <text class="copy" x="48" y="68">Multi-tenant, with natural-language queries and specialized AI agents over business data.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT · MULTI-TENANT · AI AGENTS · VERCEL</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r3" transform="translate(0 240)">
-      <text class="title" x="48" y="24">03 / KERN</text>
-      <text class="copy" x="48" y="49">Keyboard-driven personal data OS with schema-flexible JSONB storage and connected views for information and workflows.</text>
-      <text class="copy" x="48" y="68">Integrates GitHub, Notion, calendars, Linear and RSS, then exposes personal data through an MCP server.</text>
-      <text class="meta" x="48" y="87">REACT · TYPESCRIPT · POSTGRESQL · SUPABASE · JSONB · MCP</text>
+      <text class="title" x="48" y="24">03 / KAVI AI AGENT V2</text>
+      <text class="copy" x="48" y="49">Goal-driven autonomous agent foundation with a secure action boundary and a persistent-memory adapter.</text>
+      <text class="copy" x="48" y="68">Adds validated RAG retrieval, commerce authorization, recovery policies and a production-oriented web UI/API.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT · AI AGENTS · RAG · SECURITY</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r4" transform="translate(0 350)">
-      <text class="title" x="48" y="24">04 / COSMOS</text>
-      <text class="copy" x="48" y="49">Terminal-native AI chatbot with a rich keyboard-first interface, file attachments, Markdown output and conversation history.</text>
-      <text class="copy" x="48" y="68">Provides access to 25+ language models through OpenRouter without forcing developers to leave the terminal.</text>
-      <text class="meta" x="48" y="87">PYTHON · TEXTUAL · OPENROUTER · TUI · CLI</text>
+      <text class="title" x="48" y="24">04 / UNIVERSAL AI KNOWLEDGE HUB</text>
+      <text class="copy" x="48" y="49">Reusable knowledge sources, retrieval, grounded answers and a chat engine.</text>
+      <text class="copy" x="48" y="68">Also built as a multi-tenant SaaS version of the same hub.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT · RAG · SAAS · CHAT</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r5" transform="translate(0 460)">
-      <text class="title" x="48" y="24">05 / HALLUCINATION SUPPRESSION</text>
-      <text class="copy" x="48" y="49">Research pipeline combining confidence scoring, named-entity routing, Wikidata evidence retrieval and contradiction checks.</text>
-      <text class="copy" x="48" y="68">Uses RoBERTa natural-language inference and explores a blockchain audit layer for traceable verification results.</text>
-      <text class="meta" x="48" y="87">PYTHON · TRANSFORMERS · NLP · WIKIDATA · ROBERTA · BLOCKCHAIN · SRIP 2026</text>
+      <text class="title" x="48" y="24">05 / WHATSAPP AI KIT</text>
+      <text class="copy" x="48" y="49">Reusable WhatsApp Web AI engine with admin registration and QR pairing.</text>
+      <text class="copy" x="48" y="68">Built as a reusable kit rather than a one-off bot.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT · WHATSAPP WEB · AI</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r6" transform="translate(0 570)">
-      <text class="title" x="48" y="24">06 / LANDROID</text>
-      <text class="copy" x="48" y="49">Land-intelligence workflow for drone-captured orthomosaic GeoTIFF imagery, delivered through a cross-platform client.</text>
-      <text class="copy" x="48" y="68">Derives NDVI insights, plant-health zones, tree counts and map overlays from geospatial source data.</text>
-      <text class="meta" x="48" y="87">FLUTTER · FASTAPI · PYTHON · SUPABASE · POSTGIS · GEOTIFF</text>
+      <text class="title" x="48" y="24">06 / SOFTORA</text>
+      <text class="copy" x="48" y="49">Softora IT solutions website built with React and an Express backend.</text>
+      <text class="copy" x="48" y="68">Includes a MongoDB-backed admin area and a RAG chat assistant.</text>
+      <text class="meta" x="48" y="87">REACT · EXPRESS · MONGODB · RAG</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r7" transform="translate(0 680)">
-      <text class="title" x="48" y="24">07 / STUDENT DASHBOARD</text>
-      <text class="copy" x="48" y="49">Unified academic workspace for VIT students that replaces scattered information with one practical daily interface.</text>
-      <text class="copy" x="48" y="68">Combines attendance tracking, timetable access and planning tools around common student workflows.</text>
-      <text class="meta" x="48" y="87">REACT · NODE.JS · TYPESCRIPT · POSTGRESQL · ACADEMIC TOOLS</text>
+      <text class="title" x="48" y="24">07 / SOFTCV</text>
+      <text class="copy" x="48" y="49">Live resume builder released under the Softora brand.</text>
+      <text class="copy" x="48" y="68">Web app written in TypeScript.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT · WEB APP · SOFTORA</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r8" transform="translate(0 790)">
-      <text class="title" x="48" y="24">08 / ARBOR</text>
-      <text class="copy" x="48" y="49">Visual problem-solving environment where each problem becomes a navigable hierarchy of tasks and sub-problems.</text>
-      <text class="copy" x="48" y="68">Supports decomposition, backtracking and AI-assisted reasoning through an interactive node-based canvas.</text>
-      <text class="meta" x="48" y="87">REACT · TYPESCRIPT · REACT FLOW · OPENAI API · INTERACTION DESIGN</text>
+      <text class="title" x="48" y="24">08 / SEU-AIMS</text>
+      <text class="copy" x="48" y="49">Virtual learning environment / LMS for one university department, designed to grow later.</text>
+      <text class="copy" x="48" y="68">MERN modular monolith: one Express API, one React app and worker processes; CA Recovery is one module.</text>
+      <text class="meta" x="48" y="87">MERN · JAVASCRIPT · SEUSL · SWT22022</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r9" transform="translate(0 900)">
-      <text class="title" x="48" y="24">09 / NOTIONWIDGETS</text>
-      <text class="copy" x="48" y="49">Native iOS app that turns Notion databases into configurable home-screen widgets for frequently checked information.</text>
-      <text class="copy" x="48" y="68">Designed for schedules, tasks and academic events, with WidgetKit rendering and smart database filtering.</text>
-      <text class="meta" x="48" y="87">SWIFT · SWIFTUI · WIDGETKIT · NOTION API · IOS</text>
+      <text class="title" x="48" y="24">09 / SEUSL AI ASSISTANT</text>
+      <text class="copy" x="48" y="49">AI chatbot for South Eastern University of Sri Lanka using retrieval-augmented generation.</text>
+      <text class="copy" x="48" y="68">Uses the Gemma open-source model, FAISS vector search over local university data and a Streamlit chat UI.</text>
+      <text class="meta" x="48" y="87">PYTHON · RAG · GEMMA · FAISS · STREAMLIT</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r10" transform="translate(0 1010)">
-      <text class="title" x="48" y="24">10 / PLANNER</text>
-      <text class="copy" x="48" y="49">Native productivity planner focused on clear task scheduling, deadlines and prioritization without interface clutter.</text>
-      <text class="copy" x="48" y="68">Uses persistent local data and SwiftUI components to provide a responsive, platform-consistent planning experience.</text>
-      <text class="meta" x="48" y="87">SWIFT · SWIFTUI · CORE DATA · IOS</text>
+      <text class="title" x="48" y="24">10 / SOFTORA ENTERPRISE AI OS (SAIOS)</text>
+      <text class="copy" x="48" y="49">Softora Enterprise AI Operating System, a Next.js project.</text>
+      <text class="copy" x="48" y="68">Early-stage repository; the README is still the default create-next-app text.</text>
+      <text class="meta" x="48" y="87">NEXT.JS · TYPESCRIPT</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r11" transform="translate(0 1120)">
-      <text class="title" x="48" y="24">11 / LOBE</text>
-      <text class="copy" x="48" y="49">Personal knowledge OS that brings thoughts, projects and life administration into one connected web workspace.</text>
-      <text class="copy" x="48" y="68">Combines rich documents, databases, calendars, kanban boards and a visual map of connected information.</text>
-      <text class="meta" x="48" y="87">TYPESCRIPT · REACT · POSTGRESQL · KNOWLEDGE SYSTEMS</text>
+      <text class="title" x="48" y="24">11 / IKRAM VILLA</text>
+      <text class="copy" x="48" y="49">Premium luxury villa booking website with a chat API deployed on Vercel.</text>
+      <text class="copy" x="48" y="68">Front end built in React.</text>
+      <text class="meta" x="48" y="87">REACT · TYPESCRIPT · VERCEL</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r12" transform="translate(0 1230)">
-      <text class="title" x="48" y="24">12 / BILLING SYSTEM</text>
-      <text class="copy" x="48" y="49">Full-stack billing and inventory platform with dynamic customer sales, multi-product invoices and reusable templates.</text>
-      <text class="copy" x="48" y="68">Uses a flexible JSONB schema and JWT authorization across admin, franchise and cashier role boundaries.</text>
-      <text class="meta" x="48" y="87">NODE.JS · EXPRESS · TYPESCRIPT · POSTGRESQL · JSONB · JWT</text>
+      <text class="title" x="48" y="24">12 / MATRIX MOBILES</text>
+      <text class="copy" x="48" y="49">Mobile phone storefront web app scaffolded with Google AI Studio.</text>
+      <text class="copy" x="48" y="68">Trust Mobiles is a duplicate of this storefront under another name.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT · NODE.JS · AI STUDIO</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r13" transform="translate(0 1340)">
-      <text class="title" x="48" y="24">13 / TERMINALTYPE</text>
-      <text class="copy" x="48" y="49">Monkeytype-inspired terminal typing test designed for developers who prefer fast, keyboard-only tools.</text>
-      <text class="copy" x="48" y="68">Calculates words per minute and accuracy in real time, provides immediate feedback and installs through Homebrew.</text>
-      <text class="meta" x="48" y="87">JAVASCRIPT · NODE.JS · TUI · CLI · HOMEBREW</text>
+      <text class="title" x="48" y="24">13 / TEAM TRACK</text>
+      <text class="copy" x="48" y="49">Employee management system written in C.</text>
+      <text class="copy" x="48" y="68">2025 project; the repository has no README yet.</text>
+      <text class="meta" x="48" y="87">C · EMPLOYEE MANAGEMENT</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r14" transform="translate(0 1450)">
-      <text class="title" x="48" y="24">14 / FINSIGHT AI</text>
-      <text class="copy" x="48" y="49">AI-assisted fintech project developed for the ArcNight 2026 hackathon to make portfolio information easier to interpret.</text>
-      <text class="copy" x="48" y="68">Explores conversational financial analysis and portfolio intelligence through a focused web interface.</text>
-      <text class="meta" x="48" y="87">PYTHON · NEXT.JS · AI · FINTECH · ARCNIGHT 2026</text>
+      <text class="title" x="48" y="24">14 / CHEQUE WRITER</text>
+      <text class="copy" x="48" y="49">Cheque-writing tool written in TypeScript.</text>
+      <text class="copy" x="48" y="68">The repository has no README yet, so its scope is not documented.</text>
+      <text class="meta" x="48" y="87">TYPESCRIPT</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
     <g class="row r15" transform="translate(0 1560)">
-      <text class="title" x="48" y="24">15 / COURSE &amp; MODULE RECOGNITION</text>
-      <text class="copy" x="48" y="49">Document-processing utility that identifies courses and modules by extracting structured codes from institutional files.</text>
-      <text class="copy" x="48" y="68">Automates repetitive academic-document classification and converts unstructured source material into usable records.</text>
-      <text class="meta" x="48" y="87">PYTHON · DOCUMENT PARSING · DATA EXTRACTION · AUTOMATION</text>
+      <text class="title" x="48" y="24">15 / EXPENSE TRACKER</text>
+      <text class="copy" x="48" y="49">Expense tracker front end written in HTML.</text>
+      <text class="copy" x="48" y="68">Small project; the repository has no README yet.</text>
+      <text class="meta" x="48" y="87">HTML · FRONT END</text>
       <line class="rule" x1="48" y1="104" x2="952" y2="104"/>
     </g>
   </g>
