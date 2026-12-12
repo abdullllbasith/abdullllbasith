@@ -6,7 +6,9 @@
 
 *I build AI agents, full-stack web products, and the guardrails that keep them safe.*
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Building+AI+agents+that+act+safely;Full-stack+TypeScript+%2B+React+%2B+Express;Cardano+%26+Midnight+%E2%80%94+privacy+%2B+trust+layers;Turning+ideas+into+shipped+products" alt="Typing animation" />
+<img src="assets/coding-24h.svg" alt="Animated: back view of a developer coding with coffee while the sun and moon cross the window over 24 hours" width="800" />
+
+</div>
 
 </div>
 
